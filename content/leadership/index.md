@@ -59,7 +59,7 @@ Jennifer Emberger, MD, serves as the vice president. She is a practicing infecti
 
 <img src="/images/dewitt.jpg" width="240" >
 
-Michael DeWitt, MS, serves as the secretary. He is an infectious disease epidemiologist and ecologist at Wake Forest University School of Medicine.
+Michael E. DeWitt, serves as the secretary. He is an infectious disease epidemiologist and ecologist at Wake Forest University School of Medicine.
 
 </div>
 
@@ -69,8 +69,9 @@ Michael DeWitt, MS, serves as the secretary. He is an infectious disease epidemi
 
 <div class="container">
 
+<img src="/images/crilley.jpg">
 
-Julia Cook, MD, serves as the treasurer. She is a practicing infectious disease physician and assistant professor at Wake Forest University School of Medicine.
+Thomas Crilley, MD, serves as the treasurer. He is a practicing infectious disease physician and assistant professor at Wake Forest University School of Medicine.
 
 </div>
 
