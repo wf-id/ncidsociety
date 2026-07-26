@@ -39,11 +39,11 @@ NC ID Fellowship Programs
 | Atrium Health Wake Forest Baptist            | Winston Salem, NC     | [link](https://www.wakehealth.edu/about-us/training-programs/pharmacy-residency/programs/infectious-diseases)                             |
 | Cone Health – Moses Cone Hospital            | Greensboro, NC        | [link](https://www.conehealth.com/people-career-resources/student-programs/pharmacy-residency/pgy2-infectious-disease-pharmacy-residency/)     |
 | Duke University Hospital                     | Durham, NC            | [link](https://pharmacy.duke.edu/residency-programs/infectious-diseases-pharmacy-pgy2)                              |
-| ECU Heath                                   | Greenville, NC        | [link](https://careers.ecuhealth.org/pages/pgy2-infectious-diseases-residency?gcd=948343728.1755787306)      |
+| ECU Health                                  | Greenville, NC        | [link](https://careers.ecuhealth.org/pages/pgy2-infectious-diseases-residency?gcd=948343728.1755787306)      |
 | Novant Health Forsyth Medical Center         | Winston-Salem, NC     | [link](https://www.novanthealth.org/medical-education/residency-programs/pharmacy-residency/fmc-pgy2-infectious-diseases-pharmacy-residency/) |
 | Novant Health Presbyterian Medical Center    | Charlotte, NC         | [link](https://www.novanthealth.org/medical-education/residency-programs/pharmacy-residency/pmc-pgy2-infectious-diseases-pharmacy-residency/) |
 | University of North Carolina Medical Center  | Chapel Hill, NC       | [link](https://www.uncmedicalcenter.org/uncmc/professional-education-and-services/pharmacy-residency-programs/our-programs/infectious-diseases/) |
-| WakeMed Health and Hospitals                 | Winston-Salem, NC     | [link](https://www.wakemed.org/careers/graduate-medical-education/pharmacy-residency/pgy2-pharmacy-residency-infectious-diseases)                     |
+| WakeMed Health and Hospitals                 | Raleigh, NC           | [link](https://www.wakemed.org/careers/graduate-medical-education/pharmacy-residency/pgy2-pharmacy-residency-infectious-diseases)                     |
 
 
 ### Physician Assistant Fellowship Programs
