@@ -1,7 +1,6 @@
 ---
 title: "Sponsors and Supporters"
-description: "Key resources for members"
-featured_image: ''
+description: "Sponsors and supporters of the North Carolina Infectious Diseases Society"
 type: 'page'
 menu:
   main:

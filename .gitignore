@@ -39,3 +39,7 @@ vignettes/*.pdf
 # R Environment Variables
 .Renviron
 bios.md
+
+# Hugo build artifacts
+.hugo_build.lock
+/public/

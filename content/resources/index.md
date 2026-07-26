@@ -1,7 +1,6 @@
 ---
 title: "Resources"
 description: "Key resources for members"
-featured_image: ''
 type: 'page'
 featured_image: '/images/header1.png'
 menu:

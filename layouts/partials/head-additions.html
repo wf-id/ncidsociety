@@ -1,0 +1,63 @@
+{{/* Site-level additions to the document head (Ananke hook).
+     Adds a canonical URL and JSON-LD structured data for search engines. */}}
+<link rel="canonical" href="{{ .Permalink }}">
+
+{{- if .IsHome }}
+{{- $org := dict
+  "@type" "MedicalOrganization"
+  "@id" (printf "%s#organization" site.BaseURL)
+  "name" "North Carolina Infectious Diseases Society"
+  "alternateName" "NCIDS"
+  "url" site.BaseURL
+  "logo" ("images/android-chrome-512x512.png" | absURL)
+  "description" site.Params.description
+  "areaServed" (dict "@type" "State" "name" "North Carolina")
+  "parentOrganization" (dict "@type" "Organization" "name" "Infectious Diseases Society of America" "url" "https://www.idsociety.org/")
+  "sameAs" (slice "https://github.com/wf-id/ncidsociety")
+}}
+{{- $website := dict
+  "@type" "WebSite"
+  "@id" (printf "%s#website" site.BaseURL)
+  "name" site.Title
+  "url" site.BaseURL
+  "publisher" (dict "@id" (printf "%s#organization" site.BaseURL))
+}}
+{{- $graph := slice $org $website }}
+
+{{/* Upcoming-conference Event markup, driven by the `event` front matter in
+     content/_index.md. Emitted only while the event is in the future so
+     expired events never linger in search results. */}}
+{{- with .Params.event }}
+{{- $end := time (default .start_date (.end_date | default .start_date)) }}
+{{- if ge $end.Unix now.Unix }}
+{{- $address := dict
+  "@type" "PostalAddress"
+  "streetAddress" (.street_address | default "")
+  "addressLocality" (.locality | default "")
+  "addressRegion" (.region | default "NC")
+  "addressCountry" "US"
+}}
+{{- $event := dict
+  "@type" "Event"
+  "name" .name
+  "startDate" .start_date
+  "endDate" (.end_date | default .start_date)
+  "eventAttendanceMode" "https://schema.org/OfflineEventAttendanceMode"
+  "eventStatus" "https://schema.org/EventScheduled"
+  "location" (dict "@type" "Place" "name" (.location_name | default "") "address" $address)
+  "organizer" (dict "@id" (printf "%s#organization" site.BaseURL))
+  "url" (.url | default site.BaseURL)
+  "description" (.description | default site.Params.description)
+}}
+{{- $graph = $graph | append $event }}
+{{- end }}
+{{- end }}
+<script type="application/ld+json">{{ dict "@context" "https://schema.org" "@graph" $graph | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- else }}
+{{- $crumbs := slice
+  (dict "@type" "ListItem" "position" 1 "name" "Home" "item" site.BaseURL)
+  (dict "@type" "ListItem" "position" 2 "name" .Title "item" .Permalink)
+}}
+{{- $breadcrumb := dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $crumbs }}
+<script type="application/ld+json">{{ $breadcrumb | jsonify (dict "indent" "  ") | safeJS }}</script>
+{{- end }}

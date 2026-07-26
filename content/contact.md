@@ -1,7 +1,6 @@
 ---
 title: "Contact"
-description: "Reach out!"
-featured_image: ''
+description: "Contact the North Carolina Infectious Diseases Society"
 type: 'page'
 omit_header_text: true
 featured_image: ''

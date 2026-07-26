@@ -1,7 +1,6 @@
 ---
 title: "Bylaws"
-description: "More about joining"
-featured_image: ''
+description: "Bylaws of the North Carolina Infectious Diseases Society"
 type: 'page'
 featured_image: '/images/header1.png'
 menu:
