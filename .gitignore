@@ -43,3 +43,4 @@ bios.md
 # Hugo build artifacts
 .hugo_build.lock
 /public/
+/resources/
