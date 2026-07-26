@@ -1,13 +1,14 @@
 title = "North Carolina Infectious Diseases Society"
 baseURL = "https://www.ncidsociety.com"
-languageCode = "en-us"
+locale = "en-us"
 theme = "ananke"
-resourceDir = "../resources"
 
 DefaultContentLanguage = "en"
 SectionPagesMenu = "main"
-Paginate = 10 # this is set low for demonstrating with dummy content. Set to a higher number
 enableRobotsTXT = true
+
+[pagination]
+  pagerSize = 10
 
 [sitemap]
   changefreq = "monthly"
@@ -15,6 +16,7 @@ enableRobotsTXT = true
   filename = "sitemap.xml"
 
 [params]
+  mainSections = ["news"]
   text_color = ""
   author = ""
   favicon = "images/favicon.ico"
