@@ -13,10 +13,12 @@ Our bylaws are available below:
 [Bylaws](https://app.box.com/s/oivq88brfxv9c6s2j2lyz6emiprpmrem)
 
 <style>
-    iframe {
-    width: 20em;
+.bylaws-embed {
+    width: 100%;
+    max-width: 45em;
     height: 30em;
+    border: 0;
 }
 </style>
 
-<iframe src="https://app.box.com/embed/s/oivq88brfxv9c6s2j2lyz6emiprpmrem" frameborder="0" allowfullscreen webkitallowfullscreen msallowfullscreen></iframe>
+<iframe class="bylaws-embed" title="NCIDS bylaws document" src="https://app.box.com/embed/s/oivq88brfxv9c6s2j2lyz6emiprpmrem" allowfullscreen></iframe>
