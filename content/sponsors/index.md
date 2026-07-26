@@ -4,6 +4,7 @@ description: "Sponsors and supporters of the North Carolina Infectious Diseases 
 type: 'page'
 menu:
   main:
+    name: "Sponsors"
     weight: 98
 ---
 
