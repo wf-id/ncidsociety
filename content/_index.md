@@ -4,6 +4,18 @@ title: "NC Infectious Disease Society"
 description: "Infectious Diseases Society in North Carolina"
 theme_version: '2.8.2'
 featured_image: '/images/header1.png'
+# Details for the next conference; used to generate schema.org Event
+# structured data while the date is still in the future.
+event:
+  name: "NCIDS Spring Clinical and Scientific Meeting"
+  start_date: "2026-03-14"
+  end_date: "2026-03-14"
+  url: "https://www.piedmontahec.org/courses-and-events/77104/nc-infectious-disease-society-spring-clinical-and-scientific-meeting"
+  location_name: "The Friday Center"
+  street_address: "100 Friday Center Dr"
+  locality: "Chapel Hill"
+  region: "NC"
+  description: "Spring scientific conference of the North Carolina Infectious Diseases Society with CME available for physicians and pharmacists."
 ---
 
 ## Who we are
@@ -12,7 +24,7 @@ The North Carolina Infectious Diseases Society (NCIDS) is an organization of pha
 
 We are a state affiliate of the [Infectious Diseases Society of America](https://www.idsociety.org/).
 
-![]("/images/IDSA_Affiliate_Logo_Blue_Transparent.png")
+![Infectious Diseases Society of America affiliate logo](/images/IDSA_Affiliate_Logo_Blue_Transparent.png)
 
 ## NCIDS Spring Conference
 
@@ -36,7 +48,7 @@ A limited number of rooms have been reserved for participants for Friday, March 
 
 **Deadline for reservations is February 10, 2026.**
 
-### Full Pogram
+### Full Program
 
 See [the full program here](../images/77104-Infectious-Disease.pdf)
 

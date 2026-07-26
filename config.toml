@@ -19,7 +19,9 @@ enableRobotsTXT = true
   author = ""
   favicon = "images/favicon.ico"
   site_logo = "images/android-chrome-192x192.png"
-  description = "Infectious Diseases in North Carolina"
+  description = "NCIDS is a professional society of physicians, pharmacists, and scientists advancing infectious disease care, research, and public health in North Carolina."
+  # default social sharing image (og:image) for pages without their own
+  images = ["images/header1.png"]
   # choose a background color from any on this page: http://tachyons.io/docs/themes/skins/ and preface it with "bg-"
   background_color_class = "bg-black"
   recent_posts_number = 3

@@ -1,7 +1,6 @@
 ---
 title: "About"
 description: "More about our members"
-featured_image: ''
 type: 'page'
 featured_image: '/images/header1.png'
 menu:
@@ -10,9 +9,9 @@ menu:
 ---
 
 The North Carolina Infectious Diseases Society is a 501c(6) organization registered in the state of North Carolina.
-We are affiliated with the [Infectious Diseases Society of America](idsa.org).
+We are affiliated with the [Infectious Diseases Society of America](https://www.idsociety.org/).
 
-![](/images/Affiliate_GN.png)
+![Infectious Diseases Society of America affiliate logo](/images/Affiliate_GN.png)
 
 ## Physical Location
 

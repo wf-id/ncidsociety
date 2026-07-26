@@ -1,7 +1,6 @@
 ---
 title: "Leadership"
 description: "Our leadership and board"
-featured_image: ''
 type: 'page'
 featured_image: '/images/header1.png'
 menu:
