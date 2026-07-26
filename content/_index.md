@@ -26,13 +26,17 @@ We are a state affiliate of the [Infectious Diseases Society of America](https:/
 
 ![Infectious Diseases Society of America affiliate logo](/images/IDSA_Affiliate_Logo_Blue_Transparent.png)
 
-## NCIDS Spring Conference
+## Upcoming Events
 
-NCIDS is excited to announce a date for the spring scientific conference on <u>**March 14, 2026**</u> in Chapel Hill, North Carolina at the Friday Center (100 Friday Center, Dr, Chapel Hill, NC). CME will be available for attendees (both physician and pharmacist)
+### ID Week 2026
 
-[Register here at this link](https://www.piedmontahec.org/courses-and-events/77104/nc-infectious-disease-society-spring-clinical-and-scientific-meeting)
+NCIDS is planning an event at [IDWeek 2026](https://idweek.org/) — details to be announced. Check back soon!
 
-### Featured Speakers
+## 2026 Spring Conference
+
+The NCIDS Spring Clinical and Scientific Meeting was held on **March 14, 2026** at the Friday Center in Chapel Hill, North Carolina, with CME offered for both physician and pharmacist attendees. Thank you to all of our speakers, sponsors, and attendees for making the meeting a success!
+
+Featured speakers included:
 
 <span style="text-align: left;">
 
@@ -43,14 +47,16 @@ NCIDS is excited to announce a date for the spring scientific conference on <u>*
 * [Deverick Anderson, MD, MPH](https://medicine.duke.edu/profile/deverick-john-anderson), Duke University Medical School
 </span>
 
-### Hotel Accommodations
-A limited number of rooms have been reserved for participants for Friday, March 13, 2026 at the [Courtyard by Marriott Chapel Hill](https://www.guestreservations.com/courtyard-by-marriott-chapel-hill/booking), 100 Marriott Way, Chapel Hill, NC. The room rate is $189.00. To make your reservations, call the Marriott at 919-883-0700 and refer to “NC Infectious Disease Society” for the group rate. Individuals are responsible for making their own reservations. 
+[The full program is available here](../images/77104-Infectious-Disease.pdf)
 
-**Deadline for reservations is February 10, 2026.**
+### Photos from the Meeting
 
-### Full Program
-
-See [the full program here](../images/77104-Infectious-Disease.pdf)
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; align-items: start;">
+  <img src="/images/spring-2026/amr-plenary.jpg" alt="Plenary presentation on global projections of antimicrobial resistance at the 2026 NCIDS Spring Meeting" style="width: 100%; border-radius: 4px;">
+  <img src="/images/spring-2026/case-presentation.jpg" alt="Clinical case presentation at the 2026 NCIDS Spring Meeting" style="width: 100%; border-radius: 4px;">
+  <img src="/images/spring-2026/audience.jpg" alt="Attendees at the 2026 NCIDS Spring Meeting in the Friday Center" style="width: 100%; border-radius: 4px;">
+  <img src="/images/spring-2026/attendees.jpg" alt="Attendees listening to a presentation at the 2026 NCIDS Spring Meeting" style="width: 100%; border-radius: 4px;">
+</div>
 
 ## Interested in Joining?
 
