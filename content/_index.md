@@ -30,3 +30,9 @@ We are a state affiliate of the [Infectious Diseases Society of America](https:/
 Check out [our membership page for details on joining]({{< ref "/membership/index.md" >}}).
 
 ## Latest News
+
+### 2026 IDWeek Social!
+Meet us at the [Yardhouse](https://www.yardhouse.com/locations/dc/washington/washington-d-c-chinatown/8376) on October 22, 2026 from 6-8pm for complimentary hors d'oeuvres. Please RSVP [at this link](https://redcap.school.wakehealth.edu/surveys/?s=A3JDAKNC3PCYXYX4).
+
+812 7th Street NW
+Washington, DC 20001
