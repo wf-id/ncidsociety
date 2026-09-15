@@ -32,7 +32,9 @@ Check out [our membership page for details on joining]({{< ref "/membership/inde
 ## Latest News
 
 ### 2026 IDWeek Social!
-Meet us at the [Yardhouse](https://www.yardhouse.com/locations/dc/washington/washington-d-c-chinatown/8376) on October 22, 2026 from 6-8pm for complimentary hors d'oeuvres. Please RSVP [at this link](https://redcap.school.wakehealth.edu/surveys/?s=A3JDAKNC3PCYXYX4).
+Meet us at the [Yard House](https://www.yardhouse.com/locations/dc/washington/washington-d-c-chinatown/8376) on October 22, 2026 from 6-8pm for complimentary hors d'oeuvres **just two blocks from the convention center**. 
+Please RSVP [at this link](https://redcap.school.wakehealth.edu/surveys/?s=A3JDAKNC3PCYXYX4).
 
-812 7th Street NW
+[812 7th Street NW](https://www.yardhouse.com/locations/dc/washington/washington-d-c-chinatown/8376)
+
 Washington, DC 20001
